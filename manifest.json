@@ -1,7 +1,7 @@
 {
   "name": "Kavşak Teknoloji",
   "short_name": "Kavşak Tekno",
-  "description": "Kavşak Teknoloji: Gaziantep’te üç şubeli teknoloji mağazası; dizüstü, ses, giyilebilir ve aksesuar. Size en yakın şubeyi bulun, yol tarifi alın, stok sorun. Demo site; içerik kurgusaldır.",
+  "description": "Kavşak Teknoloji: Gaziantep’te üç şubeli teknoloji mağazası; dizüstü, ses, giyilebilir ve aksesuar. Size en yakın şubeyi bulun, yol tarifi alın, stok sorun.; içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

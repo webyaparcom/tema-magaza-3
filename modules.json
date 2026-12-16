@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,7 +1897,7 @@
           "ru": "Kavşak в цифрах"
         },
         "metin": {
-          "tr": "Etiketin «aç» tutamağına dokunun; arkasındaki not açılsın. Kurgusal demo verileri.",
+          "tr": "Etiketin «aç» tutamağına dokunun; arkasındaki not açılsın..",
           "en": "Tap the tag’s «open» tab to read the note on the back. Fictional demo figures.",
           "ar": "المس لسان «افتح» في البطاقة لتقرأ الملاحظة خلفها. بيانات تجريبية افتراضية.",
           "de": "Tippen Sie auf den «öffnen»-Tab des Etiketts, um die Notiz auf der Rückseite zu lesen. Fiktive Demo-Daten.",
@@ -1923,7 +1923,7 @@
           "ru": "Kavşak в цифрах"
         },
         "description": {
-          "tr": "Kurgusal demo verileri.",
+          "tr": ".",
           "en": "Fictional demo figures.",
           "ar": "بيانات تجريبية افتراضية.",
           "de": "Fiktive Demo-Daten.",
@@ -2121,7 +2121,7 @@
           "ru": "Кто в каком филиале и в каком отделе?"
         },
         "description": {
-          "tr": "İçerik kurgusaldır; görseller temsilîdir. Bu bir kurulum demosudur.",
+          "tr": "Bu bir kurulum demosudur.",
           "en": "Content is fictional and images are representative. This is a setup demo.",
           "ar": "المحتوى افتراضي والصور تمثيلية. هذا عرض تجريبي للإعداد.",
           "de": "Der Inhalt ist fiktiv; die Bilder sind symbolisch. Dies ist eine Einrichtungsdemo.",
@@ -2587,7 +2587,7 @@
           "ru": "Ближайший филиал, маршрут в одно касание"
         },
         "metin": {
-          "tr": "Üç şube her gün 10:00 – 22:00 açık. Hattın duraklarında telefon, WhatsApp, e-posta ve diğer iki şube; son durak merkez şube. Stok sorun, ürün aynı gün size en yakın şubeye gelsin. İçerik kurgusaldır; görseller temsilîdir. Bu bir kurulum demosudur.",
+          "tr": "Üç şube her gün 10:00 – 22:00 açık. Hattın duraklarında telefon, WhatsApp, e-posta ve diğer iki şube; son durak merkez şube. Stok sorun, ürün aynı gün size en yakın şubeye gelsin. Bu bir kurulum demosudur.",
           "en": "All three branches are open daily 10:00 – 22:00. The stops on the line are phone, WhatsApp, e-mail and our other two branches; the last stop is the main branch. Ask about stock and the product comes to your nearest branch the same day. Content is fictional and images are representative. This is a setup demo.",
           "ar": "الفروع الثلاثة مفتوحة يوميًا 10:00 – 22:00. محطات الخط هي الهاتف وواتساب والبريد وفرعانا الآخران؛ والمحطة الأخيرة هي الفرع الرئيسي. اسأل عن المخزون ليصل المنتج إلى أقرب فرع إليك في اليوم نفسه. المحتوى افتراضي والصور تمثيلية. هذا عرض تجريبي للإعداد.",
           "de": "Alle drei Filialen sind täglich von 10:00 – 22:00 Uhr geöffnet. An den Haltestellen der Linie: Telefon, WhatsApp, E-Mail und die beiden anderen Filialen; Endstation ist die Hauptfiliale. Fragen Sie nach dem Bestand, der Artikel kommt am selben Tag in die Ihnen nächste Filiale. Die Inhalte sind fiktiv; die Bilder symbolisch. Dies ist eine Einrichtungs-Demo.",
@@ -2645,7 +2645,7 @@
           "ru": "Ближайший филиал, маршрут в одно касание"
         },
         "description": {
-          "tr": "İçerik kurgusaldır; görseller temsilîdir. Bu bir kurulum demosudur.",
+          "tr": "Bu bir kurulum demosudur.",
           "en": "Content is fictional and images are representative. This is a setup demo.",
           "ar": "المحتوى افتراضي والصور تمثيلية. هذا عرض تجريبي للإعداد.",
           "de": "Der Inhalt ist fiktiv; die Bilder sind symbolisch. Dies ist eine Einrichtungsdemo.",
@@ -2659,7 +2659,7 @@
           "ru": "Kavşak Teknoloji"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -2907,7 +2907,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3066,7 +3066,7 @@
           "ru": "На этой неделе в филиалах"
         },
         "metin": {
-          "tr": "Kareler kendiliğinden ilerler; ekranın iki yanına dokunun ya da halkadan seçin. İçerik kurgusaldır; görseller temsilîdir. Bu bir kurulum demosudur.",
+          "tr": "Kareler kendiliğinden ilerler; ekranın iki yanına dokunun ya da halkadan seçin. Bu bir kurulum demosudur.",
           "en": "Frames move on by themselves; tap either side of the screen or pick a ring. Content is fictional and images are representative. This is a setup demo.",
           "ar": "تتقدم اللقطات تلقائيًا؛ المس جانبي الشاشة أو اختر دائرة. المحتوى افتراضي والصور تمثيلية. هذا عرض تجريبي للإعداد.",
           "de": "Die Bilder wechseln automatisch; tippen Sie auf eine Bildschirmseite oder wählen Sie über den Ring. Die Inhalte sind fiktiv; die Bilder sind symbolisch. Dies ist eine Einrichtungsdemo.",
@@ -3333,7 +3333,7 @@
           "ru": "От одного перекрёстка к трём филиалам"
         },
         "metin": {
-          "tr": "Kareler kendiliğinden ilerler; halkaya dokunup atlayın ya da durdurun. İçerik kurgusaldır; görseller temsilîdir. Bu bir kurulum demosudur.",
+          "tr": "Kareler kendiliğinden ilerler; halkaya dokunup atlayın ya da durdurun. Bu bir kurulum demosudur.",
           "en": "Frames move on by themselves; tap a ring to jump or pause. Content is fictional and images are representative. This is a setup demo.",
           "ar": "تتقدم اللقطات تلقائيًا؛ المس دائرة للانتقال أو الإيقاف. المحتوى افتراضي والصور تمثيلية. هذا عرض تجريبي للإعداد.",
           "de": "Die Bilder wechseln automatisch; tippen Sie auf den Ring, um zu springen oder anzuhalten. Die Inhalte sind fiktiv; die Bilder sind symbolisch. Dies ist eine Einrichtungsdemo.",
